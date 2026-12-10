@@ -6,6 +6,8 @@ import pandas as pd
 import streamlit as st
 
 
+st.set_page_config(page_title="Titanic Survival Predictor")
+
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "titanic_model.pkl"
 FEATURES_PATH = BASE_DIR / "model_features.pkl"
@@ -20,7 +22,6 @@ def load_model():
     return model, list(features)
 
 
-st.set_page_title("Titanic Survival Predictor")
 st.title("Titanic Survival Predictor")
 st.write("Enter passenger details to estimate the probability of survival.")
 
